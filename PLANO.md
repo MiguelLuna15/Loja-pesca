@@ -280,8 +280,8 @@ Rascunho inicial do backlog:
 | [x] | Criar o arquivo `.gitignore` (com `.env` dentro!) **antes** do primeiro commit | O arquivo existe e você sabe dizer para que ele serve |
 | [x] | Criar o repositório `loja-pesca` no GitHub | O repositório aparece no seu perfil |
 | [ ] | Configurar o repositório para você operar **sozinho**: sem exigir aprovação de outra pessoa nos PRs, apagar a branch automaticamente depois do merge, e proteger a `main` contra ser apagada | As configurações estão feitas e você sabe o que cada uma faz |
-| [ ] | Conectar a pasta do computador ao repositório | `git remote -v` mostra o endereço do GitHub |
-| [ ] | Primeiro ciclo direto na `main`: `git add` → `git commit` → `git push` | Seu código aparece no site do GitHub 🎉 |
+| [x] | Conectar a pasta do computador ao repositório | `git remote -v` mostra o endereço do GitHub |
+| [x] | Primeiro ciclo direto na `main`: `git add` → `git commit` → `git push` | Seu código aparece no site do GitHub 🎉 |
 | [ ] | Primeiro **PR**: criar uma branch (`git switch -c docs/readme`), escrever o `README.md` (a "capa" do projeto), commit, push, abrir o PR no GitHub, ler as mudanças e fazer o merge | O PR aparece como *Merged* e o README aparece na página do repositório |
 | [ ] | Voltar para a `main` atualizada: `git switch main` → `git pull` | Sua pasta local tem o README que veio do merge |
 
@@ -595,6 +595,10 @@ Como o pagamento é simulado e sempre "aprovado", o pedido já nasce como **Pago
 | Terminal | A **seta pra cima** (↑) traz de volta o último comando digitado, sem precisar escrever de novo |
 | GitHub | Use o **e-mail disfarçado** (`...@users.noreply.github.com`) no `git config`, para o seu e-mail real não ficar público nos commits |
 | Segurança | Códigos de recuperação, senhas e tokens **nunca** vão em print, chat ou na pasta do projeto |
+| Terminal | **Ctrl + C** cancela um comando que ficou parado esperando |
+| Terminal | Digite o começo de um nome de arquivo e aperte **Tab**: o terminal completa sozinho |
+| GitHub | Se o login do `git push` pelo navegador travar, use o modo com código: `git config --global credential.gitHubAuthModes device` e digite o código em github.com/login/device |
+| Segurança | Antes de clicar em "Authorize", confira: quem pede, se o endereço é github.com e se foi você que pediu |
 
 ---
 

@@ -93,3 +93,26 @@ Ao fim de cada sessão, registre aqui (o guia te ajuda). Isso vira a memória do
 
 **Próximo passo:** começar a **Fase 3: GitHub**: criar a conta, ativar a verificação em duas etapas e fazer o primeiro commit.
 
+---
+
+## Sessão 3: 17/12/2026 (Fase 3: GitHub, parte 1)
+
+**Passo a passo do que fizemos:**
+1. Entrei no GitHub pelo notebook com a conta que eu já tinha no celular (**MiguelLuna15**). Não precisei baixar nada: o **Git** já estava instalado.
+2. Ativei a **verificação em duas etapas (2FA)** com um app autenticador no celular. Agora, pra entrar, precisa da senha **e** do código de 6 números.
+3. Mandei sem querer um print com os **códigos de recuperação**. Aprendi que eles são a chave reserva da conta e nunca podem ser mostrados. Gerei códigos novos e os antigos pararam de valer.
+4. Liguei o **e-mail privado** no GitHub e configurei minha assinatura no Git (`git config --global user.name` e `user.email`) com o e-mail disfarçado, pra meu e-mail de verdade não ficar público.
+5. Criei o arquivo **`.gitignore`** com o `.env` dentro, **antes** do primeiro commit. É a lista do que nunca vai pro GitHub (senhas!).
+6. Criei a pasta do projeto no GitHub, o **repositório** `Loja-pesca`.
+7. O Claude conferiu as fotos da pasta `docs/` com as do site e colocou as 5 que faltavam (vara, caixa e camisa de lado).
+8. Rodei `git init -b main`: o Git começou a prestar atenção na pasta. Os arquivos ficaram verdes com **U** (ainda fora de qualquer foto).
+9. Rodei `git add .` pra colocar tudo no enquadramento (os arquivos viraram **A**) e `git commit -m "..."` pra tirar a **primeira foto** do projeto.
+10. Conectei a pasta ao GitHub com `git remote add origin ...` e conferi com `git remote -v`.
+11. Rodei `git push -u origin main`. O login pelo navegador travou (a "portinha" `127.0.0.1` já tinha fechado), então usamos o **modo com código** em github.com/login/device. Deu `main -> main`: o projeto está no GitHub! 🎉
+
+**O que aprendi** (com as minhas palavras): Git é o negócio que você usa pra salvar os seus projetos; o GitHub é onde você coloca seus projetos à mostra. *(o Miguel completa o resto, se quiser)*
+
+**O que ficou de dúvida:** *(o Miguel completa, se tiver)*
+
+**Próximo passo:** configurar o repositório (proteger a `main`, apagar branches depois do merge), fazer o **primeiro pull request** com o `README.md` e trazer o resultado de volta com `git pull`.
+
