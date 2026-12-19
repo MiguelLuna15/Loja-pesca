@@ -600,6 +600,9 @@ Como o pagamento é simulado e sempre "aprovado", o pedido já nasce como **Pago
 | GitHub | Use o **e-mail disfarçado** (`...@users.noreply.github.com`) no `git config`, para o seu e-mail real não ficar público nos commits |
 | Segurança | Códigos de recuperação, senhas e tokens **nunca** vão em print, chat ou na pasta do projeto |
 | Terminal | **Ctrl + C** cancela um comando que ficou parado esperando |
+| Terminal | **Esc** apaga a linha inteira que você está digitando; **Ctrl + Z** desfaz; `cls` limpa a tela |
+| Terminal | No terminal do VS Code, o **botão direito do mouse cola** o que estava copiado. Cuidado! |
+| Terminal | No terminal, o **espaço separa as partes** do comando: `git add .` funciona, `git add.` dá erro |
 | Terminal | Digite o começo de um nome de arquivo e aperte **Tab**: o terminal completa sozinho |
 | GitHub | Se o login do `git push` pelo navegador travar, use o modo com código: `git config --global credential.gitHubAuthModes device` e digite o código em github.com/login/device |
 | Segurança | Antes de clicar em "Authorize", confira: quem pede, se o endereço é github.com e se foi você que pediu |
