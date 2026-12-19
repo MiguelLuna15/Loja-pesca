@@ -23,4 +23,5 @@ Loja online de artigos de pesca: do primeiro lance ao troféu.
 - [ ] Site com dados de exemplo
 - [ ] Banco de dados
 - [ ] API
-- [ ] Loja no ar## Tecnologias
+- [ ] Loja no ar
+
