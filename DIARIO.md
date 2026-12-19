@@ -116,3 +116,26 @@ Ao fim de cada sessão, registre aqui (o guia te ajuda). Isso vira a memória do
 
 **Próximo passo:** configurar o repositório (proteger a `main`, apagar branches depois do merge), fazer o **primeiro pull request** com o `README.md` e trazer o resultado de volta com `git pull`.
 
+---
+
+## Sessão 4: 19/12/2026 (fim da Fase 3: primeiro pull request)
+
+**Passo a passo do que fizemos:**
+1. Troquei o login do admin no desenho das telas para o meu e-mail e uma senha inventada só pra loja. Aprendi que senha escrita no código da tela qualquer um lê, e que no site de verdade o admin vai ser criado por script, com a senha embaralhada (hash) no banco.
+2. No **Settings** do repositório, liguei o **"Automatically delete head branches"**: o rascunho é apagado sozinho depois de juntar na `main`.
+3. Criei a regra **"Proteger main"** (Rules → Rulesets): ninguém apaga a `main` nem força um envio que apaga fotos antigas. O GitHub pediu o código do 2FA pra confirmar que era eu.
+4. Entendi as palavras novas: **branch** é um álbum de rascunho, **pull request** é o "pedido pra puxar" o rascunho pra dentro da `main`, e **merge** é juntar.
+5. Criei o rascunho com `git switch -c docs/readme` (o nome lá embaixo no VS Code mudou de `main` para `docs/readme`).
+6. Escrevi o **README.md** em Markdown (`#` título, `-` lista, `**` negrito, `- [x]` caixinha marcada) e vi como fica com **Ctrl + Shift + V**.
+7. Rodei `git add README.md`, `git commit -m "..."` e `git push -u origin docs/readme` para enviar o rascunho.
+8. No GitHub, abri o **pull request #1**, revisei em **Files changed** (linhas novas em verde) e fiz o **merge**. Ficou roxo, "Merged", e o rascunho sumiu sozinho.
+9. Corrigi um `## Tecnologias` sobrando direto pelo site. Aprendi que editar pelo site vai direto pra `main`; o costume é corrigir no rascunho antes do merge.
+10. Voltei pro notebook com `git switch main`, `git pull` (traz o que é novo do GitHub) e `git branch -d docs/readme` (apaga o rascunho do notebook).
+11. Tirei a dúvida sobre as tecnologias: o que fizemos até agora foi o **desenho** (maquete). React e TypeScript (front-end) vêm na Fase 4, SQL na Fase 5 e Python/FastAPI (back-end) na Fase 6, tudo com código digitado por mim.
+
+**O que aprendi** (com as minhas palavras): nunca colocar senha no GitHub, porque tudo o que vai pra lá fica publicado e, se for uma senha que eu uso no dia a dia, todo mundo tem acesso. *(o Miguel completa o resto, se quiser)*
+
+**O que ficou de dúvida:** *(o Miguel completa, se tiver)*
+
+**Próximo passo:** começar a **Fase 4: front-end com dados de exemplo** (Vite + React + TypeScript), já com o fluxo branch → PR.
+

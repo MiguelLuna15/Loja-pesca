@@ -279,11 +279,11 @@ Rascunho inicial do backlog:
 | [x] | Configurar seu nome e e-mail no Git (`git config --global ...`) | `git config --global --list` mostra seu nome e e-mail |
 | [x] | Criar o arquivo `.gitignore` (com `.env` dentro!) **antes** do primeiro commit | O arquivo existe e você sabe dizer para que ele serve |
 | [x] | Criar o repositório `loja-pesca` no GitHub | O repositório aparece no seu perfil |
-| [ ] | Configurar o repositório para você operar **sozinho**: sem exigir aprovação de outra pessoa nos PRs, apagar a branch automaticamente depois do merge, e proteger a `main` contra ser apagada | As configurações estão feitas e você sabe o que cada uma faz |
+| [x] | Configurar o repositório para você operar **sozinho**: sem exigir aprovação de outra pessoa nos PRs, apagar a branch automaticamente depois do merge, e proteger a `main` contra ser apagada | As configurações estão feitas e você sabe o que cada uma faz |
 | [x] | Conectar a pasta do computador ao repositório | `git remote -v` mostra o endereço do GitHub |
 | [x] | Primeiro ciclo direto na `main`: `git add` → `git commit` → `git push` | Seu código aparece no site do GitHub 🎉 |
-| [ ] | Primeiro **PR**: criar uma branch (`git switch -c docs/readme`), escrever o `README.md` (a "capa" do projeto), commit, push, abrir o PR no GitHub, ler as mudanças e fazer o merge | O PR aparece como *Merged* e o README aparece na página do repositório |
-| [ ] | Voltar para a `main` atualizada: `git switch main` → `git pull` | Sua pasta local tem o README que veio do merge |
+| [x] | Primeiro **PR**: criar uma branch (`git switch -c docs/readme`), escrever o `README.md` (a "capa" do projeto), commit, push, abrir o PR no GitHub, ler as mudanças e fazer o merge | O PR aparece como *Merged* e o README aparece na página do repositório |
+| [x] | Voltar para a `main` atualizada: `git switch main` → `git pull` | Sua pasta local tem o README que veio do merge |
 
 **Entrega esperada da fase:** seu código está no GitHub, você sabe fazer um commit sozinho e já fez **um pull request do começo ao fim** sem ajuda de ninguém.
 
@@ -292,6 +292,10 @@ Rascunho inicial do backlog:
 **Teste seu entendimento:**
 1. Qual a diferença entre Git e GitHub?
 2. Por que nunca colocar senha num arquivo que vai pro GitHub?
+
+> **Respostas do Miguel (19/12/2026):**
+> - Git é o negócio que você usa pra salvar os seus projetos; o GitHub é onde você coloca seus projetos à mostra.
+> - Porque tudo o que vai pro GitHub fica publicado. Se for uma senha que você usa no dia a dia, todo mundo tem acesso a ela, e a segurança cai.
 
 ---
 
