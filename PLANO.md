@@ -640,5 +640,35 @@ Como o pagamento é simulado e sempre "aprovado", o pedido já nasce como **Pago
 | **Instalador** | O arquivo que você baixa e que coloca um programa no computador (aquele do "Próximo, Próximo, Concluir") |
 | **Kanban** | Quadro com colunas (A fazer → Fazendo → Feito) para acompanhar tarefas |
 | **Tag (etiqueta)** | Um rótulo que diz de que tipo é uma tarefa (Front-end, API...) |
+| **Markdown** | Jeito de formatar texto com símbolos simples (`#` título, `-` lista, `**negrito**`). Arquivos `.md` |
+| **Main** | A branch principal, a versão oficial do projeto |
+| **Origin** | Apelido do endereço do seu repositório no GitHub ("origem") |
+| **2FA** | Verificação em duas etapas: senha + código do celular |
+
+### Comandos do Git (cola rápida)
+
+| Comando | Tradução | O que faz | Direção |
+|---|---|---|---|
+| `git init` | iniciar | Faz o Git começar a vigiar a pasta (só uma vez por projeto) | 💻 |
+| `git status` | situação | Mostra o que mudou e o que vai entrar na próxima foto | 💻 |
+| `git add .` | adicionar | Chama tudo que mudou pro enquadramento da foto | 💻 |
+| `git commit -m "..."` | registrar + **m**ensagem | Tira a foto, com uma legenda | 💻 |
+| `git push` | empurrar | Envia as fotos do notebook pro GitHub | 💻 → 🌐 |
+| `git pull` | puxar | Traz as fotos novas do GitHub pro notebook | 🌐 → 💻 |
+| `git switch nome` | trocar | Troca de branch (de álbum) | 💻 |
+| `git switch -c nome` | trocar + **c**riar | Cria uma branch nova e já vai pra ela | 💻 |
+| `git branch -d nome` | galho + **d**eletar | Apaga uma branch do notebook | 💻 |
+| `git remote add origin URL` | remoto | Guarda o endereço do GitHub com o apelido `origin` | 💻 |
+| `git log --oneline` | diário de bordo, uma linha | Lista as fotos já tiradas | 💻 |
+
+**Pull request ≠ `git pull`:** o `git pull` traz coisas do GitHub pro notebook. O **pull request** é uma página no GitHub onde você pede pra `main` puxar o rascunho pra dentro dela.
+
+### Como descobrir sozinho o que uma palavra nova significa
+1. **Traduza a palavra do inglês.** Quase todo comando é um verbo simples: push = empurrar, switch = trocar, merge = juntar.
+2. **Pergunte "onde?"**: isso acontece no notebook 💻 ou no GitHub 🌐? E "pra onde vai"?
+3. **Letra com tracinho é abreviação** de uma palavra em inglês: `-m` message, `-c` create, `-d` delete, `-u` upstream ("lembre o caminho").
+4. **Procure aqui no glossário** (Ctrl + F no PLANO.md).
+5. **Peça ajuda ao próprio comando:** `git switch --help` abre a explicação oficial.
+6. **Só então pergunte ao Claude**, já dizendo o que você acha que é. Chutar antes ajuda a memorizar.
 
 *(O glossário cresce com você: toda palavra nova que aparecer, a gente adiciona aqui.)*
