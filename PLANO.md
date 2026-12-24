@@ -603,6 +603,8 @@ Como o pagamento é simulado e sempre "aprovado", o pedido já nasce como **Pago
 | Terminal | **Esc** apaga a linha inteira que você está digitando; **Ctrl + Z** desfaz; `cls` limpa a tela |
 | Terminal | No terminal do VS Code, o **botão direito do mouse cola** o que estava copiado. Cuidado! |
 | Terminal | No terminal, o **espaço separa as partes** do comando: `git add .` funciona, `git add.` dá erro |
+| Git | Nome de branch usa a barra **`/`** (`feat/frontend-inicial`), nunca a barra invertida `\`, que é a dos caminhos do Windows |
+| Git | `-u` é o mesmo que `--set-upstream`. Um tracinho vem com letra (`-u`), dois tracinhos com palavra inteira (`--set-upstream`) |
 | Terminal | Digite o começo de um nome de arquivo e aperte **Tab**: o terminal completa sozinho |
 | GitHub | Se o login do `git push` pelo navegador travar, use o modo com código: `git config --global credential.gitHubAuthModes device` e digite o código em github.com/login/device |
 | Segurança | Antes de clicar em "Authorize", confira: quem pede, se o endereço é github.com e se foi você que pediu |
