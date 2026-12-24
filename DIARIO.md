@@ -139,3 +139,25 @@ Ao fim de cada sessão, registre aqui (o guia te ajuda). Isso vira a memória do
 
 **Próximo passo:** começar a **Fase 4: front-end com dados de exemplo** (Vite + React + TypeScript), já com o fluxo branch → PR.
 
+---
+
+## Sessão 5: 23/12/2026 (começo da Fase 4: o site rodando)
+
+**Passo a passo do que fizemos:**
+1. Tirei dúvidas da sessão passada: pull request ≠ `git pull`, merge = juntar o rascunho na `main`, switch = trocar (não compartilhar), origin = apelido do endereço do GitHub. O Claude colocou uma **cola de comandos do Git** e uma estratégia para descobrir palavras novas no fim do PLANO.md.
+2. Aprendi os prefixos de branch: `feat/` (algo novo no site), `fix/` (consertar um defeito) e `docs/` (textos que o cliente não vê).
+3. Criei o rascunho `feat/frontend-inicial`.
+4. Rodei `npm create vite@latest frontend -- --template react-ts`. O **npm** é a "loja de peças de código prontas" e o **Vite** monta e roda o projeto. Escolhi o **ESLint** (o revisor automático de código) e disse **No** para as DevTools.
+5. Conheci as pastas: o código do site fica em **`src`**; o resto é configuração.
+6. Entrei na pasta com `cd frontend` (cd = mudar de pasta, ls = listar) e rodei `npm install`, que baixou as peças na pasta `node_modules` (que nunca vai pro GitHub). Deu "0 vulnerabilities".
+7. Liguei o site com `npm run dev` e abri `http://localhost:5173` (localhost = este computador). O Firewall perguntou se liberava a rede: cancelei, porque não precisa.
+8. **Mudei minha primeira linha de código:** no `src/App.tsx`, troquei o `<h1>Get started</h1>` por `<h1>🎣 Sunset Hook</h1>` e a tela atualizou sozinha (HMR).
+9. Abri um **segundo terminal** para o Git, porque o primeiro fica ocupado mantendo o site ligado. Os avisos de LF/CRLF são só warnings: o jeito do Windows de pular linha.
+10. Tirei a foto: "Cria o projeto do front-end com Vite, React e TypeScript".
+
+**O que aprendi** (com as minhas palavras): *(o Miguel completa)*
+
+**O que ficou de dúvida:** *(o Miguel completa, se tiver)*
+
+**Próximo passo:** criar a lista de produtos de exemplo em TypeScript e começar a montar a vitrine; depois abrir o PR do `feat/frontend-inicial`.
+

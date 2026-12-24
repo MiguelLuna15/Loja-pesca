@@ -657,6 +657,7 @@ Como o pagamento é simulado e sempre "aprovado", o pedido já nasce como **Pago
 | `git add .` | adicionar | Chama tudo que mudou pro enquadramento da foto | 💻 |
 | `git commit -m "..."` | registrar + **m**ensagem | Tira a foto, com uma legenda | 💻 |
 | `git push` | empurrar | Envia as fotos do notebook pro GitHub | 💻 → 🌐 |
+| `git push -u origin nome` | empurrar + **u**pstream ("lembre o caminho") | **Primeiro** envio de uma branch nova: diz pra onde (`origin`) e qual branch. Depois disso, basta `git push` | 💻 → 🌐 |
 | `git pull` | puxar | Traz as fotos novas do GitHub pro notebook | 🌐 → 💻 |
 | `git switch nome` | trocar | Troca de branch (de álbum) | 💻 |
 | `git switch -c nome` | trocar + **c**riar | Cria uma branch nova e já vai pra ela | 💻 |
