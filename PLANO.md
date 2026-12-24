@@ -328,8 +328,8 @@ Rascunho inicial do backlog:
 
 **Passo a passo:**
 - [ ] Mini-exercícios de TypeScript num arquivo de teste (o guia passa desafios curtos)
-- [ ] Criar o projeto `frontend/` com Vite + React + TypeScript
-- [ ] Entender a estrutura de pastas que foi criada
+- [x] Criar o projeto `frontend/` com Vite + React + TypeScript
+- [x] Entender a estrutura de pastas que foi criada
 - [ ] Criar um arquivo com **dados de mentira** (lista de produtos e categorias)
 - [ ] Componentes: `Cabecalho`, `MenuCategorias`, `CartaoProduto`, `ListaProdutos`
 - [ ] Páginas públicas: Início, Categoria, Produto, Checkout, Confirmação, Acompanhar pedido
@@ -644,6 +644,9 @@ Como o pagamento é simulado e sempre "aprovado", o pedido já nasce como **Pago
 | **Main** | A branch principal, a versão oficial do projeto |
 | **Origin** | Apelido do endereço do seu repositório no GitHub ("origem") |
 | **2FA** | Verificação em duas etapas: senha + código do celular |
+| **npm** | Node Package Manager: a "loja de peças de código prontas" que baixa e organiza pacotes (React, Vite...) no projeto |
+| **Pacote** | Um pedaço de código pronto, feito por outras pessoas, que você instala com o npm |
+| **Vite** | ("rápido" em francês) Ferramenta que cria a estrutura do projeto do site e roda ele no navegador enquanto você programa |
 
 ### Comandos do Git (cola rápida)
 
